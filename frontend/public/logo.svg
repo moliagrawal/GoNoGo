@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcd34d" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="checkGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#86efac" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+  </defs>
+
+  <!-- CONCEPT 1: Split-circle Sun & Check (Default Visible) -->
+  <g id="concept-split-circle">
+    <!-- Left Half: Sun -->
+    <path d="M50 10 A40 40 0 0 0 50 90 Z" fill="url(#sunGrad)" />
+    <!-- Sun rays -->
+    <circle cx="20" cy="50" r="4" fill="#f59e0b" />
+    <circle cx="28" cy="28" r="4" fill="#f59e0b" />
+    <circle cx="28" cy="72" r="4" fill="#f59e0b" />
+    
+    <!-- Right Half: Checkmark Shape -->
+    <path d="M50 10 A40 40 0 0 1 50 90 L50 75 L75 40 L50 25 Z" fill="url(#checkGrad)" />
+    <!-- Checkmark cutout/stroke -->
+    <path d="M45 50 L55 60 L80 25" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- CONCEPT 2: Rounded Square Cloud & Check (Hidden, change display to inline to see) -->
+  <g id="concept-cloud-check" display="none">
+    <rect x="10" y="10" width="80" height="80" rx="20" fill="url(#sunGrad)" />
+    <!-- Cloud Silhouette -->
+    <path d="M30 60 A15 15 0 0 1 30 30 A20 20 0 0 1 70 30 A15 15 0 0 1 70 60 Z" fill="#ffffff" />
+    <!-- Checkmark -->
+    <path d="M40 50 L50 60 L75 30" fill="none" stroke="url(#checkGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

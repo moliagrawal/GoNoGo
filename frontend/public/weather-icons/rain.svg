@@ -1,0 +1,25 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="rainDrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  
+  <path d="M18 42C18 37.5817 21.5817 34 26 34C27.027 34 28.0089 34.1932 28.9113 34.5422C30.6865 29.7431 35.3374 26 41 26C47.6274 26 53 31.3726 53 38C53 38.3094 52.9883 38.616 52.9653 38.9193C53.5936 38.3245 54.4533 38 55.3333 38C57.9107 38 60 40.0893 60 42.6667C60 45.244 57.9107 47.3333 55.3333 47.3333H18C13.5817 47.3333 10 43.7516 10 39.3333C10 34.915 13.5817 31.3333 18 31.3333C18 31.3333 18 31.3333 18 31.3333V42Z" fill="url(#cloudGrad)" filter="url(#shadow)"/>
+  
+  <g fill="url(#rainDrop)">
+    <rect x="22" y="48" width="3" height="8" rx="1.5" transform="rotate(-15 23.5 52)"/>
+    <rect x="32" y="50" width="3" height="8" rx="1.5" transform="rotate(-15 33.5 54)"/>
+    <rect x="42" y="48" width="3" height="8" rx="1.5" transform="rotate(-15 43.5 52)"/>
+    <rect x="27" y="54" width="3" height="8" rx="1.5" transform="rotate(-15 28.5 58)"/>
+    <rect x="37" y="54" width="3" height="8" rx="1.5" transform="rotate(-15 38.5 58)"/>
+  </g>
+</svg>
